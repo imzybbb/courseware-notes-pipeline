@@ -95,7 +95,7 @@ courseware-notes-pipeline/
 
 ## 许可证
 
-MIT License —— 随意使用、修改、分享，保留版权声明即可（详见 [LICENSE](LICENSE)）。
+MIT + NO CLAUDE License（MITNC-1.0）—— 宽松使用、修改、分享，保留版权声明；Anthropic / Claude 除外（详见 [LICENSE](LICENSE)）。
 
 ---
 *2026-10 · courseware-notes-pipeline v3.1（A4 整页 + 瑞士主题）*
